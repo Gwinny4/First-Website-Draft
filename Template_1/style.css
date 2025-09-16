@@ -1,0 +1,92 @@
+html {
+  height: 100%;
+  width: 100%;
+}
+
+h1 {
+	color: White;
+}
+
+h2 {
+	color: White
+}
+
+ul {
+	list-style-type: none;
+	margin: 0;
+	padding: 0;
+	overflow: hidden;
+	width: 200px;
+	background-color: #333
+}
+
+li {
+	float: left;
+}
+
+li a {
+	display: block;
+	color: white;
+	text-align: center;
+	padding: 8px 16px;
+	text-decoration: none;
+}
+
+li a:hover {
+	background-color: #555;
+	color: white;
+}
+
+li{
+	display: inline;
+	background-color: #111
+}
+
+.myDiv {
+	border: 10px outset black;
+	background-color: blanchedalmond;
+	text-align:center;
+}
+
+#myHeader {
+	background-color: black;
+	color: white;
+	padding: 0px;
+	text-align:center;
+}
+
+#left {
+	background-color: black;
+	flex:1;
+}
+#center {
+	background-color: black;
+	flex:2;
+}
+#right {
+	background-color: black;
+	flex:1;
+}
+#footer {
+	background-color: black;
+	color: white;
+	height:200px;
+	overflow: auto;
+}
+#container {
+	width: 80%;
+	
+	background-color: black;
+	margin:auto;
+	text-align: center;
+}
+#header {
+	background-color: black;
+	color: white;
+	height:150px;
+}
+#main {
+	height:400px;
+	display: flex;
+	flex-basis: 0;
+}
